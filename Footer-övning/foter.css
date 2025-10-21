@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding-bottom: 80px; /* utrymme för footern */
+}
+
+.header {
+  background-color: #0099cc;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.content {
+  margin: 20px;
+  padding: 20px;
+  border: 2px solid #333;
+  border-radius: 10px;
+  background-color: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.interests {
+  margin: 20px;
+  padding: 20px;
+  background-color: #ffcc66;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact {
+  margin: 20px;
+  padding: 20px;
+  background-color: #cc99ff;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+footer {
+  background-color: #0099cc;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Hover-effekter */
+.content:hover,
+.interests:hover,
+.contact:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Länkar i kontakt-sektionen */
+.contact a {
+  color: #fff;
+  text-decoration: underline;
+  font-weight: bold;
+}
